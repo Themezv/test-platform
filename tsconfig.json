@@ -1,0 +1,7 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/swc-plugin-platform-code" },
+    { "path": "./packages/app" }
+  ]
+}
